@@ -100,8 +100,8 @@ const PrivacyPolicy = () => {
             </p>
             <p className="text-muted-foreground mt-4">
               <strong>Email:</strong>{" "}
-              <a href="mailto:info@makegoodmelbourne.com.au" className="text-accent hover:underline">
-                info@makegoodmelbourne.com.au
+              <a href="mailto:enquiries@makegood.melbourne" className="text-accent hover:underline">
+                enquiries@makegood.melbourne
               </a>
             </p>
             <p className="text-muted-foreground mt-2">

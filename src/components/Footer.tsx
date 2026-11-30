@@ -18,11 +18,11 @@ const Footer = () => {
               Make good, strip out, remediation, roofing and racking for commercial and industrial properties across Melbourne.
             </p>
             <a 
-              href="mailto:info@makegood.melbourne" data-track="footer_email"
+              href="mailto:enquiries@makegood.melbourne" data-track="footer_email"
               className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors"
             >
               <Mail className="h-4 w-4" />
-              info@makegood.melbourne
+              enquiries@makegood.melbourne
             </a>
           </div>
           

@@ -27,7 +27,7 @@ const TermsOfService = () => {
           <section className="mb-8">
             <h2 className="text-2xl font-semibold text-foreground mb-4">1. Agreement to Terms</h2>
             <p className="text-muted-foreground">
-              By accessing and using the Make Good Melbourne website (makegoodmelbourne.com.au) and our services, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website or services.
+              By accessing and using the Make Good Melbourne website (makegood.melbourne) and our services, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website or services.
             </p>
           </section>
 
@@ -128,8 +128,8 @@ const TermsOfService = () => {
             </p>
             <p className="text-muted-foreground mt-4">
               <strong>Email:</strong>{" "}
-              <a href="mailto:info@makegoodmelbourne.com.au" className="text-accent hover:underline">
-                info@makegoodmelbourne.com.au
+              <a href="mailto:enquiries@makegood.melbourne" className="text-accent hover:underline">
+                enquiries@makegood.melbourne
               </a>
             </p>
             <p className="text-muted-foreground mt-2">

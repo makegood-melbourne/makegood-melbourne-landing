@@ -4,6 +4,7 @@
 //   - shows an em dash in its visible text (house style: use commas, full stops or a colon)
 //   - has a phone number in its visible text, a tel: link or a "telephone" in structured data
 //   - mentions the Kew office address anywhere, including structured data
+//   - shows an email address other than enquiries@makegood.melbourne (info@ bounces)
 //   - uses a word to avoid from docs/TONE-OF-VOICE.md ("comprehensive", "tailored" and so on)
 //   - shows raw markdown in its text: a link like [text](/page/) or **bold** that wasn't rendered
 // Prints warnings (without failing) for indexable pages that fewer than three other pages
@@ -41,6 +42,9 @@ const snippet = (text, index) => text.slice(Math.max(0, index - 40), index + 40)
 
 // Australian phone numbers: mobiles, landlines with area code, 13/1300/1800 numbers
 const PHONE = /(?:\+61\s?|\b0)[2-478](?:[\s-]?\d){8}\b|\b1[38]00(?:[\s-]?\d){6}\b|\b13(?:[\s-]?\d){4}\b(?=\s*$)/;
+// Only enquiries@makegood.melbourne receives mail. info@ and the old makegoodmelbourne.com.au
+// domain bounce, so any other address on a page is a lost enquiry.
+const WRONG_EMAIL = /\b(?!enquiries@)[a-z0-9._%+-]+@makegood\.melbourne\b|[a-z0-9._%+-]+@makegoodmelbourne\.com\.au\b/i;
 const KEW = /Cobden\s+St|\bKew,?\s+(?:VIC|Victoria|310[1-3])\b|"addressLocality"\s*:\s*"Kew"/i;
 
 // Words to avoid, from docs/TONE-OF-VOICE.md. The build fails if a page uses one.
@@ -85,6 +89,9 @@ for (const file of walk(DIST).filter((f) => f.endsWith('.html'))) {
   if (rawLink) failures.push(`${page}  raw markdown link in page text: ${rawLink[0]}`);
   const rawBold = text.match(/\*\*[^*\s][^*]{0,60}\*\*/);
   if (rawBold) failures.push(`${page}  raw markdown bold in page text: ${rawBold[0]}`);
+
+  const wrongEmail = html.match(WRONG_EMAIL);
+  if (wrongEmail) failures.push(`${page}  email address that doesn't receive mail: ${wrongEmail[0]} (use enquiries@makegood.melbourne)`);
 
   const kew = html.match(KEW);
   if (kew) failures.push(`${page}  Kew office address: ${kew[0]}`);

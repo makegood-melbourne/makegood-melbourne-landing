@@ -90,6 +90,7 @@ The full guide, with the words to avoid and before and after examples, is [TONE-
 
 - [ ] **[build]** No phone number anywhere: no number in page text, no `tel:` links and no `telephone` in structured data.
 - [ ] **[build]** No Kew office address anywhere, including structured data.
+- [ ] **[build]** The only email address on the site is enquiries@makegood.melbourne. info@makegood.melbourne doesn't exist and bounces.
 
 ## Build checks
 
@@ -101,7 +102,7 @@ The full guide, with the words to avoid and before and after examples, is [TONE-
 | `scripts/check-links.mjs` | Internal link without trailing slash, to a redirect, or to a missing page; sitemap URL that isn't a page | |
 | `scripts/check-seo.mjs` | Missing or duplicate title, missing or duplicate meta description, no H1 or more than one H1 | Title over 60 characters or without the brand ending; description outside 120 to 155 characters |
 | `scripts/check-images.mjs` | Image without alt text, without width or height, served as JPG/PNG, over 300KB, or pointing to a missing file | Image file over 200KB; page with more than three images that aren't lazy loaded |
-| `scripts/check-content.mjs` | Em dash in page text, raw markdown (an unrendered `[link](/url/)` or `**bold**`), words to avoid from the tone guide, phone number or `tel:` link, `telephone` in structured data, Kew address | Indexable page linked from fewer than 3 other pages' main content |
+| `scripts/check-content.mjs` | Em dash in page text, raw markdown (an unrendered `[link](/url/)` or `**bold**`), words to avoid from the tone guide, phone number or `tel:` link, `telephone` in structured data, Kew address, any email address other than enquiries@ | Indexable page linked from fewer than 3 other pages' main content |
 
 Everything marked **[checklist]** above relies on the person (or chat) making the change,
 and on the PR checklist in `.github/pull_request_template.md`.

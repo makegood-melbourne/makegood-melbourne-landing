@@ -31,7 +31,7 @@ const FloatingCTAs = () => {
           <MessageCircle className="h-4 w-4" />
         </Button>
         <a
-          href="mailto:info@makegood.melbourne"
+          href="mailto:enquiries@makegood.melbourne"
           data-track="floating_email_mobile"
           aria-label="Email MakeGOOD Melbourne"
         >

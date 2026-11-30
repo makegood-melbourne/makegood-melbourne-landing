@@ -94,11 +94,11 @@ const HeroContent = () => {
           <p className="hero-reveal mt-4 text-sm" style={{ color: "rgba(255, 255, 255, 0.75)", ...reveal(420) }}>
             Free site inspection and a fixed price quote. Prefer email?{" "}
             <a
-              href="mailto:info@makegood.melbourne"
+              href="mailto:enquiries@makegood.melbourne"
               data-track="hero_email"
               className="text-white underline underline-offset-4 hover:text-primary transition-colors"
             >
-              info@makegood.melbourne
+              enquiries@makegood.melbourne
             </a>
           </p>
         </div>
