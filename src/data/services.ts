@@ -68,7 +68,7 @@ import roofMaintenanceHeroImage from "@/assets/services/commercial-roof-inspecti
 import rackingInstallationHeroImage from "@/assets/services/warehouse-pallet-racking-installation-melbourne.webp";
 import warehouseMakeGoodHeroImage from "@/assets/services/warehouse-make-good-roller-doors-hardstand-dusk-melbourne.webp";
 import stormCeilingDamageImage from "@/assets/services/storm-water-damaged-ceiling-tiles-commercial-melbourne.webp";
-import skipBinWasteRemovalHeroImage from "@/assets/services/skip-bin-commercial-waste-removal-site-clearance-melbourne.webp";
+import wasteBinClearedWarehouseHeroImage from "@/assets/services/commercial-waste-bin-cleared-warehouse-site-clearance-melbourne.webp";
 import clearedWarehouseHandoverImage from "@/assets/services/cleared-empty-warehouse-ready-for-handover-melbourne.webp";
 
 export interface FeaturedSection {
@@ -1061,8 +1061,8 @@ export const services: Service[] = [
     metaDescription: "Commercial waste removal and site clearance in Melbourne: pallets, old fitout, racking offcuts and furniture taken away before your lease handover.",
     heroText: "Waste removal and site clearance for Melbourne warehouses, factories and offices at lease end. Pallets, old fitout, racking offcuts, furniture and general rubbish sorted, loaded and taken away, so the clean and the landlord's inspection can go ahead.",
     ogImage: "/og/waste-removal-site-clearance.jpg",
-    heroImage: skipBinWasteRemovalHeroImage,
-    heroImageAlt: "Empty green skip bin ready for commercial waste removal and site clearance in Melbourne",
+    heroImage: wasteBinClearedWarehouseHeroImage,
+    heroImageAlt: "Metal waste bin on castors in a cleared Melbourne warehouse, with bare racking uprights, strapped racking beams and an open roller door",
     heroImageTitle: "Waste Removal and Site Clearance Melbourne",
     secondaryImage: clearedWarehouseHandoverImage,
     secondaryImageAlt: "Cleared empty warehouse floor ready for end of lease cleaning and handover in Melbourne",
