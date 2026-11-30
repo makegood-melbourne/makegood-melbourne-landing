@@ -62,6 +62,7 @@ PUBLISHED SERVICE PAGES TO RECOMMEND
 - /services/handover-solutions/ - Handover Solutions
 - /services/handover-solutions/end-of-lease-cleaning/ - End of Lease Cleaning
 - /services/handover-solutions/end-of-lease-relocation/ - End of Lease Relocation
+- /services/handover-solutions/waste-removal-site-clearance/ - Waste Removal and Site Clearance (pallets, old fitout, furniture and rubbish sorted, loaded and taken away before the clean)
 - /services/remediation-solutions/ - Remediation Solutions
 - /services/remediation-solutions/structural/ - Structural
 - /services/remediation-solutions/waterproofing/ - Waterproofing

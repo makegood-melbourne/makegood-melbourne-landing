@@ -54,7 +54,7 @@ export const blogTopicAndService: Record<string, { topic: Topic; service: string
   "medical-dental-clinic-make-good-melbourne": { topic: "interiors", service: "make-good-solutions", industries: ["medical-centres"] },
   "restaurant-cafe-make-good-melbourne": { topic: "interiors", service: "make-good-solutions", industries: ["hospitality-venues"] },
   "retail-make-good-melbourne-shopping-centre-tenants": { topic: "interiors", service: "make-good-solutions", industries: ["retail"] },
-  "waste-management-sustainability-make-good-works": { topic: "interiors", service: "strip-out-solutions/demolition", industries: ["commercial", "industrial"] },
+  "waste-management-sustainability-make-good-works": { topic: "interiors", service: "handover-solutions/waste-removal-site-clearance", industries: ["commercial", "industrial"] },
   // Lease planning and process
   "make-good-cost-drivers-melbourne": { topic: "lease", service: "make-good-solutions", industries: ["commercial", "industrial", "retail"] },
   "dilapidation-reports-melbourne-make-good": { topic: "lease", service: "make-good-solutions", industries: ["industrial", "commercial"] },
