@@ -3956,7 +3956,7 @@ Successful asbestos management requires early assessment, licensed removal speci
 
 **MakeGOOD Melbourne**  
 Asbestos management coordination  
-Email: info@makegood.melbourne
+Email: enquiries@makegood.melbourne
     `
   },
   {
@@ -4529,7 +4529,7 @@ Proper electrical make safe requires technical expertise, safety knowledge, buil
 
 **MakeGOOD Melbourne**  
 Licensed electrical make safe  
-Email: info@makegood.melbourne`,
+Email: enquiries@makegood.melbourne`,
   },
   {
     id: "29",
@@ -5038,7 +5038,7 @@ From minor tile replacements to complete ceiling system installations, engaging 
 
 **MakeGOOD Melbourne**  
 Ceiling repairs and make good  
-Email: info@makegood.melbourne`,
+Email: enquiries@makegood.melbourne`,
   },
   {
     id: "28",
@@ -5501,7 +5501,7 @@ Prevention through regular inspection and maintenance is always preferable to em
 
 **MakeGOOD Melbourne**  
 Building repairs and make good  
-Email: info@makegood.melbourne  
+Email: enquiries@makegood.melbourne  
 Available during business hours`,
   },
   {
@@ -5942,7 +5942,7 @@ Professional waste management planning and implementation ensures materials are 
 
 **MakeGOOD Melbourne**  
 Make good, with waste kept out of landfill  
-Email: info@makegood.melbourne`,
+Email: enquiries@makegood.melbourne`,
   },
   {
     id: "26",
@@ -6385,7 +6385,7 @@ Whether addressing fire damage during a lease term, managing end-of-lease obliga
 
 **MakeGOOD Melbourne**  
 Fire damage restoration and make good  
-Email: info@makegood.melbourne  
+Email: enquiries@makegood.melbourne  
 Available during business hours`,
   },
   {

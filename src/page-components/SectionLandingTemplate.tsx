@@ -199,7 +199,7 @@ const SectionLandingTemplateInner = ({ data }: Omit<SectionLandingTemplateProps,
                   </a>
                 </Button>
                 <Button size="lg" variant="outline" className="border-accent text-accent hover:bg-accent hover:text-accent-foreground" asChild>
-                  <a href="mailto:info@makegood.melbourne">
+                  <a href="mailto:enquiries@makegood.melbourne">
                     <Mail className="mr-2 h-5 w-5" />
                     Email Us
                   </a>

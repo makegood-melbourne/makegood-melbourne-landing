@@ -306,7 +306,7 @@ const faqs: FAQ[] = [
   {
     category: "working",
     question: "Do you have a contact number or physical address?",
-    answer: "We don't have a public phone number or office. Contact us via email at info@makegood.melbourne. We respond during business hours."
+    answer: "We don't have a public phone number or office. Contact us via email at enquiries@makegood.melbourne. We respond during business hours."
   },
   {
     category: "working",

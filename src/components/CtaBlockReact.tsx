@@ -17,7 +17,7 @@ const CtaBlockReact = () => {
               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="ml-2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </a>
             <a
-              href="mailto:info@makegood.melbourne"
+              href="mailto:enquiries@makegood.melbourne"
               className="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 ring-offset-background border border-white/50 text-white hover:bg-white/10 hover:border-white h-11 px-8"
             >
               Email Us

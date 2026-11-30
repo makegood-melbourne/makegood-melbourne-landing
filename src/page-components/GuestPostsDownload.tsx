@@ -53,9 +53,9 @@ const GuestPostsDownload = () => {
               Need help submitting? Email us at{" "}
               <a
                 className="underline underline-offset-4"
-                href="mailto:info@makegood.melbourne"
+                href="mailto:enquiries@makegood.melbourne"
               >
-                info@makegood.melbourne
+                enquiries@makegood.melbourne
               </a>
               .
             </p>
