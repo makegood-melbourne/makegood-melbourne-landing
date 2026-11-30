@@ -25,7 +25,10 @@ export const serviceCategories: {
   {
     label: "Handover Solutions",
     href: "/services/handover-solutions/",  // Clickable category header
-    slugs: ['handover-solutions/end-of-lease-cleaning', 'handover-solutions/end-of-lease-relocation']
+    slugs: ['handover-solutions/end-of-lease-cleaning', 'handover-solutions/end-of-lease-relocation', 'handover-solutions/waste-removal-site-clearance'],
+    displayNames: {
+      'handover-solutions/waste-removal-site-clearance': 'Waste Removal & Site Clearance'
+    }
   },
   {
     label: "Remediation Solutions",

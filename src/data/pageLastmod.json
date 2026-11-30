@@ -57,10 +57,10 @@
   "/learn/remediation-guide/": "2026-11-24",
   "/privacy-policy/": "2026-01-13",
   "/service-areas/": "2026-02-19",
-  "/services/": "2026-02-19",
-  "/services/handover-solutions/": "2026-11-24",
-  "/services/handover-solutions/end-of-lease-cleaning/": "2026-11-24",
-  "/services/handover-solutions/end-of-lease-relocation/": "2026-11-24",
+  "/services/": "2026-11-30",
+  "/services/handover-solutions/": "2026-11-30",
+  "/services/handover-solutions/end-of-lease-cleaning/": "2026-11-30",
+  "/services/handover-solutions/end-of-lease-relocation/": "2026-11-30",
   "/services/make-good-solutions/": "2026-11-24",
   "/services/make-good-solutions/flooring-reinstatement/": "2026-11-24",
   "/services/make-good-solutions/line-marking/": "2026-11-24",
@@ -89,5 +89,6 @@
   "/services/strip-out-solutions/demolition/": "2026-11-24",
   "/services/strip-out-solutions/make-safe/": "2026-11-24",
   "/services/strip-out-solutions/pallet-racking-removal/": "2026-11-24",
-  "/terms-of-service/": "2026-01-13"
+  "/terms-of-service/": "2026-01-13",
+  "/services/handover-solutions/waste-removal-site-clearance/": "2026-11-30"
 }

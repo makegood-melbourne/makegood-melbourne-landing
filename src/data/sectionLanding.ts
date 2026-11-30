@@ -626,11 +626,12 @@ export const sectionLandingPages: SectionLandingData[] = [
 
     serviceSlugs: [
       "handover-solutions/end-of-lease-cleaning",
-      "handover-solutions/end-of-lease-relocation"
+      "handover-solutions/end-of-lease-relocation",
+      "handover-solutions/waste-removal-site-clearance"
     ],
     carouselTitle: "OUR HANDOVER SERVICES",
     carouselTitleHighlight: "SERVICES",
-    carouselDescription: "Commercial and industrial handover support for cleaning, relocation, presentation and key handback across Melbourne.",
+    carouselDescription: "Commercial and industrial handover support for site clearance, cleaning, relocation, presentation and key handback across Melbourne.",
     useGrid: true,
 
     scopeTitle: "HANDOVER",
@@ -670,8 +671,8 @@ export const sectionLandingPages: SectionLandingData[] = [
         image: highPressureWarehouseCleaningImage,
         imageAlt: "Commercial site clearing and final warehouse clean for lease handover in Melbourne",
         imageTitle: "MakeGOOD Melbourne - Waste Removal and Site Clearing",
-        link: "/services/handover-solutions/end-of-lease-cleaning/",
-        linkLabel: "View cleaning and clearing"
+        link: "/services/handover-solutions/waste-removal-site-clearance/",
+        linkLabel: "View waste removal and site clearance"
       },
       {
         scope: "Inspection preparation",

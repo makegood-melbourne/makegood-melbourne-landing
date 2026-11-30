@@ -68,6 +68,8 @@ import roofMaintenanceHeroImage from "@/assets/services/commercial-roof-inspecti
 import rackingInstallationHeroImage from "@/assets/services/warehouse-pallet-racking-installation-melbourne.webp";
 import warehouseMakeGoodHeroImage from "@/assets/services/warehouse-make-good-roller-doors-hardstand-dusk-melbourne.webp";
 import stormCeilingDamageImage from "@/assets/services/storm-water-damaged-ceiling-tiles-commercial-melbourne.webp";
+import skipBinWasteRemovalHeroImage from "@/assets/services/skip-bin-commercial-waste-removal-site-clearance-melbourne.webp";
+import clearedWarehouseHandoverImage from "@/assets/services/cleared-empty-warehouse-ready-for-handover-melbourne.webp";
 
 export interface FeaturedSection {
   title: string;
@@ -846,6 +848,11 @@ export const services: Service[] = [
       subtitle: "We coordinate end-of-lease cleaning with relocation and warehouse floor restoration to deliver your handover on time.",
       cards: [
         {
+          slug: "handover-solutions/waste-removal-site-clearance",
+          name: "Waste Removal & Site Clearance",
+          description: "Pallets, old fitout, furniture and rubbish sorted, loaded and taken away before the clean."
+        },
+        {
           slug: "handover-solutions/end-of-lease-relocation",
           name: "End of Lease Relocation",
           description: "Vacating your warehouse or factory? We handle the make good and transport your equipment to your new site."
@@ -986,6 +993,11 @@ export const services: Service[] = [
       subtitle: "We coordinate relocation with end-of-lease cleaning and pallet racking removal to deliver your handover on time.",
       cards: [
         {
+          slug: "handover-solutions/waste-removal-site-clearance",
+          name: "Waste Removal & Site Clearance",
+          description: "Pallets, old fitout, furniture and rubbish sorted, loaded and taken away before the clean."
+        },
+        {
           slug: "handover-solutions/end-of-lease-cleaning",
           name: "End of Lease Cleaning",
           description: "Heavy-duty cleaning for lease end and make good handovers across Melbourne."
@@ -1038,6 +1050,134 @@ export const services: Service[] = [
     },
     relatedServices: ["strip-out-solutions/pallet-racking-removal", "handover-solutions/end-of-lease-cleaning", "make-good-solutions/warehouse-flooring"],
     category: "make-good",
+    published: true
+  },
+  {
+    name: "Waste Removal & Site Clearance",
+    slug: "handover-solutions/waste-removal-site-clearance",
+    title: "Waste Removal & Site Clearance",
+    metaTitle: "Waste Removal & Site Clearance Melbourne | MakeGOOD",
+    description: "Old fitout, pallets, furniture and rubbish out of your warehouse, factory or office before the clean and the landlord's inspection. Sorted on site, loaded and taken away, as part of your make good or on its own.",
+    metaDescription: "Commercial waste removal and site clearance in Melbourne: pallets, old fitout, racking offcuts and furniture taken away before your lease handover.",
+    heroText: "Waste removal and site clearance for Melbourne warehouses, factories and offices at lease end. Pallets, old fitout, racking offcuts, furniture and general rubbish sorted, loaded and taken away, so the clean and the landlord's inspection can go ahead.",
+    ogImage: "/og/waste-removal-site-clearance.jpg",
+    heroImage: skipBinWasteRemovalHeroImage,
+    heroImageAlt: "Empty green skip bin ready for commercial waste removal and site clearance in Melbourne",
+    heroImageTitle: "Waste Removal and Site Clearance Melbourne",
+    secondaryImage: clearedWarehouseHandoverImage,
+    secondaryImageAlt: "Cleared empty warehouse floor ready for end of lease cleaning and handover in Melbourne",
+    secondaryImageTitle: "Cleared Warehouse Ready for Handover Melbourne",
+    scopeTitle: "CLEARED OUT. READY FOR THE CLEAN.",
+    scopeBody: "Most lease exits leave more behind than anyone planned for. Broken pallets in the back corner. Desks nobody wanted at the new site. Shelving, offcuts from the strip out and stock that won't sell.\n\nWe sort it on site, load it and take it away, so the [end of lease cleaning](/services/handover-solutions/end-of-lease-cleaning/) starts on an empty floor. On a [warehouse make good](/services/make-good-solutions/warehouse-make-good/) the clearance is priced in with the rest of the job. If you only need the site cleared, we quote that on its own.",
+    trustBadges: ["Licensed & Insured", "Fixed-Price Quotes", "Waste Sorted On Site", "Handover Ready"],
+    benefits: [
+      "Pallets, packaging and dead stock taken away",
+      "Old fitout, partitions and carpet tiles removed after the strip out",
+      "Office furniture, shelving and filing cabinets cleared",
+      "Steel, timber and cardboard separated from general waste",
+      "Skips or truck loads organised to suit the site",
+      "Floor left clear for the cleaners and the inspection"
+    ],
+    capabilityCards: [
+      {
+        icon: "brick",
+        title: "WAREHOUSE & FACTORY",
+        items: [
+          "Broken pallets, packaging and dead stock",
+          "Shelving and offcuts left after racking removal",
+          "Cages, benches and old workshop fittings",
+          "Yards, hardstand and dock areas cleared"
+        ]
+      },
+      {
+        icon: "structure",
+        title: "OFFICE & RETAIL",
+        items: [
+          "Desks, chairs, filing cabinets and meeting room furniture",
+          "Partitions, ceiling tiles and carpet tiles after the strip out",
+          "Shop fixtures, shelving and display units",
+          "Lift and loading dock times booked with building management"
+        ]
+      },
+      {
+        icon: "waterproof",
+        title: "HOW IT'S HANDLED",
+        items: [
+          "Skips or truck loads, whichever suits the access and the volume",
+          "Steel, timber and cardboard kept out of general waste",
+          "Suspected asbestos left alone until it's tested",
+          "Floor swept and left clear for the clean"
+        ]
+      }
+    ],
+    capabilitiesTitle: "WHAT WE CLEAR",
+    capabilitiesSubtitle: "What usually comes out of a Melbourne warehouse, factory or office before the keys go back.",
+    process: [
+      { step: "Walk Through", description: "We walk the site with you and agree what goes and what stays." },
+      { step: "Fixed Price", description: "One price for the clearance, or it's included in your make good quote." },
+      { step: "Sort and Load", description: "Waste is sorted on site and loaded around your access and dock times." },
+      { step: "Floor Clear", description: "The site is left empty and swept, ready for the clean and the inspection." }
+    ],
+    linkedSpotlightBlock: {
+      title: "A COMPLETE HANDOVER",
+      titleHighlight: "SERVICE",
+      subtitle: "Clearance is the first step of the handover. These usually come straight after it.",
+      cards: [
+        {
+          slug: "handover-solutions/end-of-lease-cleaning",
+          name: "End of Lease Cleaning",
+          description: "Warehouse floors scrubbed, docks pressure washed and offices cleaned once the site is clear."
+        },
+        {
+          slug: "handover-solutions/end-of-lease-relocation",
+          name: "End of Lease Relocation",
+          description: "Racking, machinery and equipment moved to your new site while the old one is made good."
+        },
+        {
+          slug: "strip-out-solutions/pallet-racking-removal",
+          name: "Pallet Racking Removal",
+          description: "Racking dismantled, anchor holes filled and the slab ground flush for handover."
+        }
+      ]
+    },
+    faqs: [
+      {
+        question: "What can you take away?",
+        answer: "Pallets, packaging, old fitout, partitions, carpet tiles, furniture, shelving, racking offcuts, scrap metal and general rubbish from commercial and industrial sites. If something unusual is on site, include it in your photos and we'll confirm it in the quote."
+      },
+      {
+        question: "What can't go in with general waste?",
+        answer: "Chemicals, paint, oils, batteries, gas bottles, tyres and suspected asbestos all need separate disposal. List them when you send photos and we'll tell you how each one is handled and what it costs. Suspected asbestos is left alone until it's tested, and licensed removal goes into the quote if it's needed."
+      },
+      {
+        question: "Do you recycle what you remove?",
+        answer: "Steel, timber and cardboard are separated from general waste on site so they can be recycled. Mixed waste that can't be separated goes to a licensed waste facility."
+      },
+      {
+        question: "Do I need to book skip bins myself?",
+        answer: "No. We organise skips or truck loads to suit the volume, the access and the building rules. A skip on the street may need a council permit, and we allow for that in the timing."
+      },
+      {
+        question: "Can you clear the site and do the clean as well?",
+        answer: "Yes. The site is cleared first, then the end of lease cleaning starts on an empty floor. One contractor, one programme and one price."
+      },
+      {
+        question: "How much does site clearance cost?",
+        answer: "It depends on the volume, the type of waste, how far it has to be carried to the truck and the access times. There's no honest price per load before we've seen what's there. Send the address and a few photos and we'll come back with a fixed price."
+      },
+      {
+        question: "What should we take before you start?",
+        answer: "Anything you want to keep: stock, equipment going to the new site, documents and computers. Point out anything the landlord has asked to stay with the building. We confirm the list at the walk through so nothing goes that shouldn't."
+      }
+    ],
+    faqTitle: "SITE CLEARANCE FAQS",
+    ctaBlock: {
+      title: "Need the Site Cleared Before Handover?",
+      subtitle: "We do make goods all day, every day.",
+      text: "Send the address, your lease end date and a few photos of what's left. We reply within one business day to book a site visit and a fixed price."
+    },
+    relatedServices: ["handover-solutions/end-of-lease-cleaning", "handover-solutions/end-of-lease-relocation", "strip-out-solutions/pallet-racking-removal"],
+    category: "cleaning",
     published: true
   },
   {
