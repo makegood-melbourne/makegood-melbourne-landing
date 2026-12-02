@@ -2883,8 +2883,8 @@ export const services: Service[] = [
     heroImage: waterDamageLeakHeroImage,
     heroImageAlt: "Water stains and a damp tide mark along the base of a concrete tilt panel wall beside internal downpipes, with a wet slab, in a Melbourne warehouse",
     heroImageTitle: "Makegood Melbourne - Water Damage & Mould Remediation Service",
-    secondaryImage: concreteCancerImage,
-    secondaryImageAlt: "Water damaged concrete column with exposed reinforcement before remediation works in a Melbourne commercial building",
+    secondaryImage: waterproofingMembraneImage,
+    secondaryImageAlt: "Waterproofing membrane being applied to stop water getting back in, as part of commercial water damage remediation in Melbourne",
     skipAboutSection: true,
     trustBadges: ["Licensed & Insured", "Fixed-Price Quotes", "Full Reinstatement Included", "Commercial Site Coordination"],
     benefits: [
@@ -2934,8 +2934,8 @@ export const services: Service[] = [
       {
         title: "WATER DAMAGE REPAIRS THAT CONNECT BACK TO THE BUILDING",
         description: "Water damage in a commercial property can affect walls, ceilings, flooring, insulation, joinery, services and structural elements. The visible staining is often only part of the issue. The affected area needs to be assessed, damaged material removed and the building properly reinstated.\n\nWater can travel through ceiling cavities, wall framing, floor build-ups, insulation and service penetrations. By the time staining, swelling, odour or mould appears, the affected materials may extend beyond the first visible mark.\n\nCommercial sites also need the work handled in a way that considers access, business continuity, occupant safety, documentation and the planned use of the space. In some cases the job is part of a lease exit. In others it is part of a landlord repair, insurance process, building maintenance program or larger remediation project. The remediation works need to deal with the source, affected materials and reinstatement pathway.",
-        image: concreteCancerImage,
-        imageAlt: "Water damaged concrete column with exposed reinforcement before remediation works in a Melbourne commercial building",
+        image: waterproofingMembraneImage,
+        imageAlt: "Waterproofing membrane being applied to stop water getting back in, as part of commercial water damage remediation in Melbourne",
         imageLeft: true
       },
       {
