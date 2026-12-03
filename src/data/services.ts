@@ -12,6 +12,7 @@ import warehouseFloorRepairsScopeImage from "@/assets/services/warehouse-floor-r
 import flatbedTruckTransportImage from "@/assets/services/flatbed-truck-transporting-pallet-racking-melbourne-skyline.png";
 import concreteCancerImage from "@/assets/services/concrete-cancer-exposed-rebar-column-spalling-melbourne.jpeg";
 import warehouseFloorSlabDamageImage from "@/assets/services/warehouse-floor-slab-deterioration-structural-damage-melbourne.png";
+import waterDamageLeakHeroImage from "@/assets/services/warehouse-roof-leak-water-damage-tilt-panel-wall-melbourne.webp";
 import waterproofingMembraneImage from "@/assets/services/waterproofing-membrane-application-commercial-melbourne.jpeg";
 import rooftopWaterproofingImage from "@/assets/services/rooftop-waterproofing-membrane-application-melbourne.jpeg";
 import retentionWallConstructionImage from "@/assets/services/retention-wall-formwork-reinforcement-construction-melbourne.jpeg";
@@ -2879,11 +2880,11 @@ export const services: Service[] = [
     metaDescription: "Commercial water damage and mould remediation in Melbourne. Leak damage repairs, affected material removal, drying coordination and reinstatement works.",
     heroText: "Water damage and mould remediation for Melbourne offices, warehouses and tenancies. Wet materials out, the space dried, the leak fixed and the damage repaired, ready to use again or hand back.",
     ogImage: "/og/water-damage-mould-remediation.jpg",
-    heroImage: waterproofingMembraneImage,
-    heroImageAlt: "Waterproofing membrane application as part of commercial water damage remediation works in Melbourne",
+    heroImage: waterDamageLeakHeroImage,
+    heroImageAlt: "Water stains and a damp tide mark along the base of a concrete tilt panel wall beside internal downpipes, with a wet slab, in a Melbourne warehouse",
     heroImageTitle: "Makegood Melbourne - Water Damage & Mould Remediation Service",
-    secondaryImage: concreteCancerImage,
-    secondaryImageAlt: "Water damaged concrete column with exposed reinforcement before remediation works in a Melbourne commercial building",
+    secondaryImage: waterproofingMembraneImage,
+    secondaryImageAlt: "Waterproofing membrane being applied to stop water getting back in, as part of commercial water damage remediation in Melbourne",
     skipAboutSection: true,
     trustBadges: ["Licensed & Insured", "Fixed-Price Quotes", "Full Reinstatement Included", "Commercial Site Coordination"],
     benefits: [
@@ -2933,8 +2934,8 @@ export const services: Service[] = [
       {
         title: "WATER DAMAGE REPAIRS THAT CONNECT BACK TO THE BUILDING",
         description: "Water damage in a commercial property can affect walls, ceilings, flooring, insulation, joinery, services and structural elements. The visible staining is often only part of the issue. The affected area needs to be assessed, damaged material removed and the building properly reinstated.\n\nWater can travel through ceiling cavities, wall framing, floor build-ups, insulation and service penetrations. By the time staining, swelling, odour or mould appears, the affected materials may extend beyond the first visible mark.\n\nCommercial sites also need the work handled in a way that considers access, business continuity, occupant safety, documentation and the planned use of the space. In some cases the job is part of a lease exit. In others it is part of a landlord repair, insurance process, building maintenance program or larger remediation project. The remediation works need to deal with the source, affected materials and reinstatement pathway.",
-        image: concreteCancerImage,
-        imageAlt: "Water damaged concrete column with exposed reinforcement before remediation works in a Melbourne commercial building",
+        image: waterproofingMembraneImage,
+        imageAlt: "Waterproofing membrane being applied to stop water getting back in, as part of commercial water damage remediation in Melbourne",
         imageLeft: true
       },
       {
